@@ -7,7 +7,7 @@ La configuration se fait une fois, en quatre étapes. Comptez un quart d'heure. 
 bienvenue suit le même chemin.
 
 > Version technique condensée (avec les mêmes extraits de configuration) :
-> [documentation Home Assistant du dépôt](https://github.com/bonnoa/wattsup-energy/tree/main/homeassistant).
+> [documentation Home Assistant du dépôt](https://github.com/kraftpunkapp/wattsup-energy/tree/main/homeassistant).
 
 ## Avant de commencer : quels capteurs ?
 

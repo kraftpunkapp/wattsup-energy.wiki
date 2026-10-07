@@ -37,8 +37,9 @@ tard (Mon compte › Parcours de bienvenue).
   données arrivent bien.
 - Une **pastille orangée** sur une entrée du menu signale une alerte en cours sur cette page.
 - Votre nom (en bas du menu, ou votre initiale en haut à droite sur téléphone) ouvre le menu
-  du compte : Mon compte, Boîte à idées, Contact, Se déconnecter. Le numéro de version de
-  l'appli est affiché dessous.
+  du compte : Mon compte, Boîte à idées, Contact, Se déconnecter.
+- Tout en bas du menu (sur téléphone : en bas du menu du compte), le numéro de version de
+  l'appli et le lien **Aide**, qui ouvre ce guide.
 
 ## Installer l'appli sur le téléphone
 

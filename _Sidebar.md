@@ -16,4 +16,4 @@
 
 **Aide**
 - [Questions fréquentes](FAQ)
-- [Notes de version](https://github.com/bonnoa/wattsup-energy#notes-de-version)
+- [Notes de version](https://github.com/kraftpunkapp/wattsup-energy#notes-de-version)
