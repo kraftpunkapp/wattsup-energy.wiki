@@ -15,6 +15,10 @@ montants de WattsUp en dépendent.
   par mois. Cochez **La journée commence à 6 h** si votre offre compte la nuit avec la
   veille (la nuit du dimanche au lundi reste du week-end, la saison change à 6 h).
 
+Une règle peut aussi être réservée aux **jours de sobriété EDF** (option Zen Week-End Flex) :
+cochez **Seulement les jours de sobriété EDF (Zen Flex)**. Ces jours-là, elle passe avant les
+autres ; le reste du temps, elle est ignorée.
+
 Des modèles prêts à remplir sont proposés, dont **Saisons** (prix d'hiver et d'été) et
 **Week-end + 1 jour** (un jour de semaine choisi au prix du week-end, comme Zen Week-End Plus).
 
@@ -73,8 +77,9 @@ TotalEnergies, Engie, Mint, Alpiq, Enercoop, La Bellenergie, Alterna…).
   Pour une offre à **jour choisi** (Zen Week-End Plus), WattsUp essaie chaque jour de la
   semaine et vous indique le moins cher pour votre consommation ; **Ajouter à mes offres**
   reprend ce jour.
-- Quelques offres ne sont pas encore comparables (jours Zen Flex, prix spot) : leur liste est
-  en bas de la carte.
+- Les offres **Zen Flex** sont comparées avec les vrais jours de sobriété des 12 derniers mois.
+- Quelques offres ne sont pas encore comparables (prix spot) : leur liste est en bas de la
+  carte.
 
 Le catalogue vient de [comparateur-abonnements-electricite.fr](https://comparateur-abonnements-electricite.fr)
 (données ouvertes) et il est vérifié chaque jour. **Les offres peuvent ne pas être à jour :
@@ -83,6 +88,14 @@ n'est envoyée pour ce calcul.
 
 Une [alerte](Alertes-et-notifications) vous prévient quand une offre ferait économiser plus
 de 50 € par an (seuil réglable).
+
+## Jours de sobriété Zen Flex
+
+Si l'un de vos contrats a des prix propres aux jours de sobriété EDF, la carte **Jours de
+sobriété Zen Flex** montre la saison en cours (d'octobre à avril, 20 jours au plus). Les jours
+viennent du calendrier tenu par comparateur-abonnements-electricite.fr : un jour annoncé par
+EDF la veille peut manquer quelque temps. Touchez un jour pour le corriger (jour de sobriété
+ou jour normal) ; un jour entouré a été corrigé à la main. Tous les coûts en tiennent compte.
 
 ## Calendrier Tempo
 
