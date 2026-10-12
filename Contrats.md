@@ -22,37 +22,47 @@ an, frise des heures creuses sur 24 h.
 - **J'ai changé de contrat le…** : clôt l'ancien la veille et ouvre le nouveau.
 - Pour un contrat résilié : décochez « Toujours en cours » et indiquez la date.
 
-## Comparer les offres
+## Comparer votre contrat
 
-**« Coût simulé de chaque offre sur votre consommation réelle »** : chaque contrat enregistré
-est rejoué heure par heure sur votre propre consommation. Vous voyez combien chaque offre vous
-aurait coûté. Pour comparer une offre proche de la vôtre, **Dupliquer en offre à comparer**
-puis modifiez les prix.
+La carte **Comparez votre contrat** classe, du moins cher au plus cher, toutes les offres
+rejouées heure par heure sur votre consommation des 12 derniers mois, **aux prix
+d'aujourd'hui** :
+
+- votre **contrat en cours** (pastille **En cours**) : c'est la référence ;
+- vos **offres simulées** (mention « Offre simulée ») : pour en créer une proche de votre
+  contrat, **Dupliquer en offre à comparer** puis modifiez les prix ;
+- les **offres du marché** (nom du fournisseur, « Offre du marché · grille du … ») ;
+- vos **anciens contrats** (« Ancien contrat · jusqu'au … »), masqués par défaut : **Voir
+  votre ancien contrat** les affiche.
+
+À droite, le coût sur un an et l'écart avec votre contrat : **en vert** ce qui coûterait moins
+cher, **en rouge** ce qui coûterait plus, « ≈ même coût » à moins d'un euro près. Le bandeau
+en haut de la page donne l'offre la plus économique.
+
+**Payé sur les 12 derniers mois** est ce que vous avez réellement payé : chaque jour avec le
+contrat et les prix en vigueur ce jour-là. Il peut différer du coût de votre contrat actuel,
+calculé lui aux prix d'aujourd'hui sur toute l'année (changement de contrat ou de prix en
+cours d'année).
 
 En envoi quotidien, la comparaison d'un contrat à heures creuses dont les plages diffèrent des
-vôtres est approximative ; un bandeau le signale.
+vôtres est approximative ; c'est signalé sous l'offre.
 
-## Les offres du marché
+### Les offres du marché
 
-Sous vos propres offres, la carte **Offres du marché** compare aussi les offres des
-fournisseurs (EDF dont les tarifs réglementés, TotalEnergies, Engie, Mint, Alpiq, Enercoop, La
-Bellenergie, Alterna…) sur votre consommation des mêmes mois, heure par heure, avec votre
-contrat actuel comme référence.
+Le classement inclut les offres des fournisseurs (EDF dont les tarifs réglementés,
+TotalEnergies, Engie, Mint, Alpiq, Enercoop, La Bellenergie, Alterna…).
 
 - **Puissance du compteur** : indiquez-la la première fois (6, 9 ou 12 kVA en un clic, ou une
   autre dans la liste). Elle figure sur votre facture et votre contrat ; vous pouvez la changer
-  à tout moment dans l'en-tête de la carte. Une offre qui n'existe pas à cette puissance n'est
-  pas listée.
-- Les **5 offres les moins chères** s'affichent, avec leur coût sur un an, l'écart avec votre
-  contrat et la date de leur grille de prix (**Ancienne** au-delà de 6 mois). **Voir les N
-  offres** déplie toute la liste.
+  à tout moment en haut de la carte. Une offre qui n'existe pas à cette puissance n'est pas
+  listée.
+- Les **5 offres du marché les moins chères** s'affichent, avec la date de leur grille de prix
+  (**Ancienne** au-delà de 6 mois). **Voir les N offres du marché** déplie toute la liste.
 - **Grille officielle** ouvre la grille de prix publiée par le fournisseur.
-- **Ajouter à mes offres** copie l'offre dans vos offres à comparer, à votre puissance : vous
+- **Ajouter à mes offres** copie l'offre dans vos offres simulées, à votre puissance : vous
   pouvez ensuite la modifier, ou indiquer que vous l'avez souscrite.
 - Pour une offre dont les heures creuses dépendent du compteur, WattsUp reprend celles de votre
   contrat actuel ; s'il n'en a pas, il suppose 22 h – 6 h et le signale sous l'offre.
-- Quand une offre du marché bat toutes les vôtres, le bandeau du haut l'indique : **Meilleure
-  offre du marché**.
 - Quelques offres ne sont pas encore comparables (prix selon la saison, jour choisi par
   l'abonné, jours Zen Flex, prix spot) : leur liste est en bas de la carte.
 
