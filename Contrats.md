@@ -10,7 +10,13 @@ montants de WattsUp en dépendent.
 - **Base** : un prix du kWh et l'abonnement ;
 - **Heures creuses** : prix HP et HC, plages d'heures creuses (plusieurs plages possibles) ;
 - **Tempo** : les 6 prix (bleu, blanc, rouge × heures pleines et creuses) ;
-- **Personnalisé** : des règles par jour et par plage horaire.
+- **Personnalisé** : des règles par jour et par plage horaire, et si besoin par **période**
+  de l'année : **Toujours**, **Hiver** (novembre à mars), **Été** (avril à octobre) ou mois
+  par mois. Cochez **La journée commence à 6 h** si votre offre compte la nuit avec la
+  veille (la nuit du dimanche au lundi reste du week-end, la saison change à 6 h).
+
+Des modèles prêts à remplir sont proposés, dont **Saisons** (prix d'hiver et d'été) et
+**Week-end + 1 jour** (un jour de semaine choisi au prix du week-end, comme Zen Week-End Plus).
 
 ## Le contrat en cours
 
@@ -63,8 +69,12 @@ TotalEnergies, Engie, Mint, Alpiq, Enercoop, La Bellenergie, Alterna…).
   pouvez ensuite la modifier, ou indiquer que vous l'avez souscrite.
 - Pour une offre dont les heures creuses dépendent du compteur, WattsUp reprend celles de votre
   contrat actuel ; s'il n'en a pas, il suppose 22 h – 6 h et le signale sous l'offre.
-- Quelques offres ne sont pas encore comparables (prix selon la saison, jour choisi par
-  l'abonné, jours Zen Flex, prix spot) : leur liste est en bas de la carte.
+- Les offres **à saisons** (Zen Estival, Enercoop 2 saisons…) sont comparées comme les autres.
+  Pour une offre à **jour choisi** (Zen Week-End Plus), WattsUp essaie chaque jour de la
+  semaine et vous indique le moins cher pour votre consommation ; **Ajouter à mes offres**
+  reprend ce jour.
+- Quelques offres ne sont pas encore comparables (jours Zen Flex, prix spot) : leur liste est
+  en bas de la carte.
 
 Le catalogue vient de [comparateur-abonnements-electricite.fr](https://comparateur-abonnements-electricite.fr)
 (données ouvertes) et il est vérifié chaque jour. **Les offres peuvent ne pas être à jour :
