@@ -12,12 +12,13 @@ Seulement ce qui concerne votre foyer (selon votre profil) :
 | **Home Assistant silencieux** | aucun envoi reçu depuis un moment | 6 h (urgent après 24 h ; en envoi quotidien : 26 h et 72 h) |
 | **Production solaire en baisse** | les 3 derniers jours produisent nettement moins que d'habitude pour le même ensoleillement | 15 % (urgent à −30 %) |
 | **Dépense du mois en hausse** | à partir du 7 du mois, la dépense dépasse celle des mêmes jours de l'an dernier | 15 % (urgent au double) |
+| **Offre du marché moins chère** | une offre des fournisseurs ferait économiser au moins le seuil par an par rapport à votre contrat actuel, sur vos 12 derniers mois (puissance du compteur renseignée, page [Contrats](Contrats)) | 50 €/an (urgent au double) |
 
 ## Où les voir
 
 - Sur la [Vue d'ensemble](Vue-d-ensemble), carte **À surveiller**, avec une action en un clic.
-- Une **pastille orangée** sur l'entrée de menu concernée (Chauffage, Rentabilité, Vue
-  d'ensemble).
+- Une **pastille orangée** sur l'entrée de menu concernée (Chauffage, Rentabilité, Contrats,
+  Vue d'ensemble).
 - **Masquer** cache une alerte pendant 7 jours ; elle revient plus tôt si elle s'aggrave.
 
 ## Régler les alertes
