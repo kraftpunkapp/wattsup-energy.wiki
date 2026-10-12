@@ -5,11 +5,15 @@ montants de WattsUp en dépendent.
 
 ## Ajouter un contrat
 
-**+ Simuler un nouveau contrat** ouvre un éditeur selon le type :
+**+ Ajouter un contrat**, juste sous votre contrat en cours, propose des modèles prêts à remplir puis ouvre un éditeur selon le type :
 
 - **Base** : un prix du kWh et l'abonnement ;
 - **Heures creuses** : prix HP et HC, plages d'heures creuses (plusieurs plages possibles) ;
 - **Tempo** : les 6 prix (bleu, blanc, rouge × heures pleines et creuses) ;
+- **Prix spot** : chaque heure au prix du marché de gros (EPEX France), plus l'acheminement
+  (hiver et été), l'accise, les frais du fournisseur et la TVA, avec un plafond si votre offre
+  en prévoit un. Saisissez les montants hors taxes de la grille de votre fournisseur ; il faut
+  un envoi horaire depuis Home Assistant.
 - **Personnalisé** : des règles par jour et par plage horaire, et si besoin par **période**
   de l'année : **Toujours**, **Hiver** (novembre à mars), **Été** (avril à octobre) ou mois
   par mois. Cochez **La journée commence à 6 h** si votre offre compte la nuit avec la
@@ -78,11 +82,13 @@ TotalEnergies, Engie, Mint, Alpiq, Enercoop, La Bellenergie, Alterna…).
   semaine et vous indique le moins cher pour votre consommation ; **Ajouter à mes offres**
   reprend ce jour.
 - Les offres **Zen Flex** sont comparées avec les vrais jours de sobriété des 12 derniers mois.
-- Quelques offres ne sont pas encore comparables (prix spot) : leur liste est en bas de la
-  carte.
+- Les offres **au prix spot** (Sobry) sont rejouées avec le prix du marché de chaque heure.
+  Elles demandent un envoi horaire : en envoi quotidien, elles sont listées en bas de la carte
+  comme pas encore comparables.
 
 Le catalogue vient de [comparateur-abonnements-electricite.fr](https://comparateur-abonnements-electricite.fr)
-(données ouvertes) et il est vérifié chaque jour. **Les offres peuvent ne pas être à jour :
+(données ouvertes) et il est vérifié chaque jour. Les prix spot viennent d'[energy-charts.info](https://www.energy-charts.info)
+(données Bundesnetzagentur | SMARD.de, licence CC BY 4.0). **Les offres peuvent ne pas être à jour :
 vérifiez-les sur le site du fournisseur avant toute décision.** Aucune donnée de votre foyer
 n'est envoyée pour ce calcul.
 
