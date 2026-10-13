@@ -17,8 +17,7 @@ s'aggrave. Voir [Alertes et notifications](Alertes-et-notifications).
 - Pour l'année en cours : **« À ce rythme : ≈ X € sur l'année »**, une projection fondée sur
   les mois déjà passés et sur les mêmes mois de l'an dernier.
 - Histogramme en **€** ou en **kWh** achetés : **mois par mois** en vue année (touchez un mois
-  pour l'ouvrir), **jour par jour** en vue mois avec une **courbe de tendance** (moyenne sur
-  7 jours, qui lisse les écarts entre semaine et week-end). En option, la même période de
+  pour l'ouvrir), **jour par jour** en vue mois. En option, la même période de
   l'année précédente en barre claire : à côté de chaque mois, ou derrière chaque jour.
 - Si un autre contrat enregistré dans [Contrats](Contrats) vous aurait coûté au moins 30 € de
   moins par an, un encart vous le signale.
