@@ -125,7 +125,7 @@ pour un contrat Base).
 ## Vérifier que tout fonctionne
 
 - Dans WattsUp, le statut du menu passe à **Home Assistant connecté** avec le délai depuis le
-  dernier envoi.
+  dernier envoi. Il se met à jour tout seul, chaque minute et quand vous revenez sur l'onglet.
 - **Réglages › Home Assistant › Derniers envois** liste les envois reçus et leur résultat.
 - En cas de refus, Home Assistant affiche une notification « WattsUp Energy — envoi refusé ou
   vide » avec la raison. Elle disparaît au premier envoi accepté.

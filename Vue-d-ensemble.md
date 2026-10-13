@@ -16,8 +16,10 @@ s'aggrave. Voir [Alertes et notifications](Alertes-et-notifications).
 - Comparaison avec la **même période de l'année précédente**, en euros et en pourcentage.
 - Pour l'année en cours : **« À ce rythme : ≈ X € sur l'année »**, une projection fondée sur
   les mois déjà passés et sur les mêmes mois de l'an dernier.
-- Histogramme mois par mois en **€** ou en **kWh** achetés, avec en option le même mois de
-  l'année précédente en barre claire.
+- Histogramme en **€** ou en **kWh** achetés : **mois par mois** en vue année (touchez un mois
+  pour l'ouvrir), **jour par jour** en vue mois avec une **courbe de tendance** (moyenne sur
+  7 jours, qui lisse les écarts entre semaine et week-end). En option, la même période de
+  l'année précédente en barre claire : à côté de chaque mois, ou derrière chaque jour.
 - Si un autre contrat enregistré dans [Contrats](Contrats) vous aurait coûté au moins 30 € de
   moins par an, un encart vous le signale.
 
@@ -40,7 +42,8 @@ revente − charge.
 Avec des panneaux solaires : la production en barres et l'ensoleillement de votre commune en
 courbe, chacun sur son échelle. Le **rendement** (kWh produits pour 1 kWh/m² de soleil reçu)
 est comparé à la même période de l'année précédente. L'interrupteur « Comparer à N-1 »
-affiche la production de l'an dernier à côté.
+affiche la production de l'an dernier en barre claire (à côté de chaque mois, derrière chaque
+jour).
 
 ## Talon de consommation
 
