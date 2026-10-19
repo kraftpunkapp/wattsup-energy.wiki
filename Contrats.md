@@ -38,7 +38,8 @@ an, frise des heures creuses sur 24 h.
 
 ### Votre mensualité
 
-Vous payez par mensualités ? Touchez **Indiquer votre mensualité** et renseignez le montant
+Vous payez par mensualités ? Touchez **Indiquer votre mensualité** (proposé aussi dès le
+parcours de bienvenue) et renseignez le montant
 prélevé chaque mois, le nombre de prélèvements par an (12, ou 11 et 10 chez certains
 fournisseurs) et, si vous le connaissez, le mois de votre facture de régularisation.
 
@@ -53,7 +54,8 @@ WattsUp compare ce que vous payez sur un an à ce que coûterait votre consommat
 
 Le calcul porte sur l'année entière : être en avance l'été et en retard l'hiver est normal, la
 mensualité lisse l'année. Il faut donc **12 mois de données**, hiver compris, pour obtenir un
-verdict. Si l'écart dépasse 10 %, la [Vue d'ensemble](Vue-d-ensemble) le signale aussi.
+verdict. Si Home Assistant a laissé plus de 10 % de jours sans données, le verdict attend des envois
+complets plutôt que de se tromper. Si l'écart dépasse 10 %, la [Vue d'ensemble](Vue-d-ensemble) le signale aussi.
 
 ## Comparer votre contrat
 

@@ -17,7 +17,8 @@ s'aggrave. Voir [Alertes et notifications](Alertes-et-notifications).
 - Pour l'année en cours : **« À ce rythme : ≈ X € sur l'année »**, une projection fondée sur
   les mois déjà passés et sur les mêmes mois de l'an dernier.
 - Histogramme en **€** ou en **kWh** achetés : **mois par mois** en vue année (touchez un mois
-  pour l'ouvrir), **jour par jour** en vue mois. En option, la même période de
+  pour l'ouvrir), **jour par jour** en vue mois : touchez un jour pour lire ses chiffres à côté du graphique
+  (« Tout le mois » revient au total). En option, la même période de
   l'année précédente en barre claire : à côté de chaque mois, ou derrière chaque jour.
 - Si un autre contrat enregistré dans [Contrats](Contrats) vous aurait coûté au moins 30 € de
   moins par an, un encart vous le signale.
@@ -45,7 +46,7 @@ Avec des panneaux solaires : la production en barres et l'ensoleillement de votr
 courbe, chacun sur son échelle. Le **rendement** (kWh produits pour 1 kWh/m² de soleil reçu)
 est comparé à la même période de l'année précédente. L'interrupteur « Comparer à N-1 »
 affiche la production de l'an dernier en barre claire (à côté de chaque mois, derrière chaque
-jour).
+jour). En vue mois, touchez un jour pour lire sa production sous le graphique.
 
 ## Talon de consommation
 
