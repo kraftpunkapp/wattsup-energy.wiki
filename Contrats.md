@@ -36,6 +36,25 @@ an, frise des heures creuses sur 24 h.
 - **J'ai changé de contrat le…** : clôt l'ancien la veille et ouvre le nouveau.
 - Pour un contrat résilié : décochez « Toujours en cours » et indiquez la date.
 
+### Votre mensualité
+
+Vous payez par mensualités ? Touchez **Indiquer votre mensualité** et renseignez le montant
+prélevé chaque mois, le nombre de prélèvements par an (12, ou 11 et 10 chez certains
+fournisseurs) et, si vous le connaissez, le mois de votre facture de régularisation.
+
+WattsUp compare ce que vous payez sur un an à ce que coûterait votre consommation des
+12 derniers mois aux prix actuels de votre contrat :
+
+- **Bien ajustée** (à 5 % près), **Trop élevée** ou **Trop basse**, avec la **mensualité
+  conseillée** ;
+- avec le mois de régularisation, une estimation de cette facture : **environ X € à payer**
+  ou **en votre faveur**. Elle tient compte de ce que vous avez déjà consommé depuis la
+  dernière régularisation, et estime les mois restants d'après les mêmes mois de l'an dernier.
+
+Le calcul porte sur l'année entière : être en avance l'été et en retard l'hiver est normal, la
+mensualité lisse l'année. Il faut donc **12 mois de données**, hiver compris, pour obtenir un
+verdict. Si l'écart dépasse 10 %, la [Vue d'ensemble](Vue-d-ensemble) le signale aussi.
+
 ## Comparer votre contrat
 
 La carte **Comparez votre contrat** classe, du moins cher au plus cher, toutes les offres

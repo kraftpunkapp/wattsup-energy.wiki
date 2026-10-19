@@ -21,6 +21,9 @@ s'aggrave. Voir [Alertes et notifications](Alertes-et-notifications).
   l'année précédente en barre claire : à côté de chaque mois, ou derrière chaque jour.
 - Si un autre contrat enregistré dans [Contrats](Contrats) vous aurait coûté au moins 30 € de
   moins par an, un encart vous le signale.
+- Si votre [mensualité](Contrats#votre-mensualité) s'écarte de plus de 10 % de votre
+  consommation sur l'année, un encart indique la mensualité conseillée et la régularisation
+  estimée.
 
 Sans contrat renseigné, le budget ne peut pas être chiffré : un encart mène à
 [Contrats](Contrats).
@@ -78,6 +81,6 @@ solaire et économie solaire estimée, avec l'écart à l'année précédente.
 
 ## Masquer un bloc
 
-Les blocs « Quand consommer », « Contrat moins cher », « Heures pleines et heures creuses » et
-« Talon de consommation » ont un bouton **Masquer** (œil barré) dans leur en-tête. Pour les
+Les blocs « Quand consommer », « Contrat moins cher », « Mensualité », « Heures pleines et heures
+creuses » et « Talon de consommation » ont un bouton **Masquer** (œil barré) dans leur en-tête. Pour les
 réafficher : **Réglages › Vue d'ensemble**.
