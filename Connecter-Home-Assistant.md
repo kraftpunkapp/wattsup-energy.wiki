@@ -127,8 +127,12 @@ pour un contrat Base).
 - Dans WattsUp, le statut du menu passe à **Home Assistant connecté** avec le délai depuis le
   dernier envoi. Il se met à jour tout seul, chaque minute et quand vous revenez sur l'onglet.
 - **Réglages › Home Assistant › Derniers envois** liste les envois reçus et leur résultat.
-- En cas de refus, Home Assistant affiche une notification « WattsUp Energy — envoi refusé ou
-  vide » avec la raison. Elle disparaît au premier envoi accepté.
+- En cas de problème, Home Assistant affiche une notification qui dit quoi corriger :
+  **envoi refusé** (token, mode, WattsUp injoignable) ou **envoi à vérifier** (par exemple le
+  capteur « Import réseau » oublié dans l'automatisation). Elle nomme aussi les capteurs
+  choisis restés sans valeur, et disparaît au premier envoi sans rien à signaler.
+- Pour profiter de ces messages après une mise à jour : Paramètres › Automatisations et
+  scènes › Blueprints › WattsUp Energy — envoi des données › « Réimporter le blueprint ».
 
 | Message | Cause probable |
 |---|---|
