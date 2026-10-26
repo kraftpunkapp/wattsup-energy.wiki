@@ -26,6 +26,13 @@ Seulement ce qui concerne votre foyer (selon votre profil) :
 **Réglages › Alertes** : un interrupteur et un seuil pour chaque alerte, et la case
 **Recevoir aussi par email** (décochée par défaut).
 
+## Créneaux de demain
+
+En plus des alertes, **Réglages › Alertes › Créneaux de demain** vous prévient le soir vers
+20 h quand un de vos appareils gagne à être lancé à un moment précis demain : au moins 0,30 €
+d'économie, ou couvert à 80 % par le solaire. Une seule notification par soir, et par email si
+vous cochez la case. Voir [Prévisions](Previsions).
+
 ## Par email
 
 Une fois la case cochée, vous recevez un email quand une alerte apparaît ou s'aggrave (au

@@ -6,6 +6,7 @@
 
 **Écrans**
 - [Vue d'ensemble](Vue-d-ensemble)
+- [Prévisions](Previsions)
 - [Contrats](Contrats)
 - [Chauffage](Chauffage)
 - [Rentabilité](Rentabilite)

@@ -33,6 +33,14 @@ nom, une icône, une couleur, une case « chauffage » et un **slug** : c'est ce
 Assistant envoie (voir [Connecter Home Assistant](Connecter-Home-Assistant)). Si Home Assistant
 envoie un slug inconnu, il est signalé ici pour le créer en un clic.
 
+### Appareils
+
+Les appareils dont vous pouvez choisir l'heure : lave-linge, lave-vaisselle, ballon d'eau
+chaude, recharge du véhicule… Ajoutez-les depuis la liste proposée puis ajustez leur
+**puissance**, la **durée** d'un cycle et la **plage permise** (par exemple 8 h – 22 h pour le
+bruit, ou à toute heure). WattsUp cherche pour chacun le créneau le moins cher (voir
+[Prévisions](Previsions)). Dix appareils au plus.
+
 ## Home Assistant et données
 
 ### Home Assistant

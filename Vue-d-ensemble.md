@@ -54,14 +54,17 @@ En envoi horaire : la puissance que la maison consomme **en permanence** (box, f
 mesurée chaque nuit entre minuit et 6 h. Elle est affichée en watts, avec son coût par an et son
 évolution sur 12 mois. Un talon qui monte signale souvent un appareil resté allumé.
 
-## Quand consommer
+## Demain
 
 Les meilleurs moments pour lancer les gros appareils, selon votre foyer :
 
+- **vos appareils** (envoi horaire) : les prochains créneaux intéressants, avec leur coût, la
+  part solaire et le gain, d'après les [prévisions](Previsions) ; le lien **Voir les
+  prévisions heure par heure** ouvre la page détaillée ;
 - **Tempo** : la couleur de demain dès qu'elle est publiée (jour rouge en premier, avec son
   prix) ;
-- **surplus solaire** : les heures où vous envoyez habituellement de l'électricité au réseau ;
-- **heures creuses** de votre contrat, avec leurs prix.
+- **heures creuses** de votre contrat, avec leurs prix ;
+- sans prévisions (envoi quotidien), le **surplus solaire** habituel des 30 derniers jours.
 
 ## Postes de consommation
 
@@ -82,6 +85,6 @@ solaire et économie solaire estimée, avec l'écart à l'année précédente.
 
 ## Masquer un bloc
 
-Les blocs « Quand consommer », « Contrat moins cher », « Mensualité », « Heures pleines et heures
+Les blocs « Demain », « Contrat moins cher », « Mensualité », « Heures pleines et heures
 creuses » et « Talon de consommation » ont un bouton **Masquer** (œil barré) dans leur en-tête. Pour les
 réafficher : **Réglages › Vue d'ensemble**.
