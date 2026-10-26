@@ -3,6 +3,9 @@
 Les réglages sont rangés en trois groupes. Sur ordinateur, le menu est à gauche ; sur
 téléphone, une liste mène à chaque section.
 
+Sur téléphone, **Réglages** est dans le menu du compte : touchez le rond à votre initiale, en
+haut à droite.
+
 ## Mon foyer
 
 ### Profil

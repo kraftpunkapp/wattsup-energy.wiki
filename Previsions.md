@@ -1,8 +1,9 @@
 # Prévisions
 
 Ce que vous allez produire, consommer et acheter **aujourd'hui et demain, heure par heure**,
-et le **meilleur moment pour lancer vos appareils**. Sur ordinateur, la page est dans le menu ;
-sur téléphone, ouvrez-la depuis la carte **Demain** de la [Vue d'ensemble](Vue-d-ensemble).
+et le **meilleur moment pour lancer vos appareils**. La page est dans le menu (sur téléphone,
+dans la barre du bas), et la carte **Demain** de la [Vue d'ensemble](Vue-d-ensemble) y mène
+aussi.
 
 Il faut des envois **horaires** de Home Assistant : en envoi quotidien, WattsUp ne connaît pas
 vos heures de consommation.
