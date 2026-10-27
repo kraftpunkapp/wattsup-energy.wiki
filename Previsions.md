@@ -30,9 +30,10 @@ sera pleine), puis les heures en barres : la consommation **couverte sur place**
 batterie) et **achetée**, la production en barre claire derrière, et en courbe le **coût d'un
 kWh de plus** à chaque heure à venir. Touchez une heure pour lire son détail.
 
-**Aujourd'hui**, les heures déjà écoulées montrent ce qui s'est **réellement passé**, avec un
-**trait** à la consommation qui était prévue (la prévision faite la veille au soir) ; les heures
-à venir, plus claires, restent prévues. Sous le graphique : « Depuis minuit : 9 kWh consommés
+**Aujourd'hui**, les heures déjà écoulées montrent ce qui s'est **réellement passé** ; une
+**courbe** suit la consommation prévue : pleine sur les heures écoulées (ce qui avait été prévu
+la veille au soir, à comparer aux barres), puis **en pointillés** sur les heures à venir, plus
+claires. Sous le graphique : « Depuis minuit : 9 kWh consommés
 pour 6,4 prévus », et de même pour la production.
 
 ## Quand lancer vos appareils
