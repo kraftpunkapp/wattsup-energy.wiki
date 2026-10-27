@@ -48,9 +48,8 @@ bruit, ou à toute heure). WattsUp cherche pour chacun le créneau le moins cher
 
 ### Home Assistant
 
-- **API d'ingestion** : date du dernier envoi reçu et, si Home Assistant l'envoie, le dernier
-  niveau de la batterie ; mode d'envoi (horaire ou quotidien), adresse d'envoi, token
-  (générer, régénérer, révoquer).
+- **API d'ingestion** : date du dernier envoi reçu, mode d'envoi (horaire ou quotidien), adresse
+  d'envoi, token (générer, régénérer, révoquer).
 - **Derniers envois** : les envois reçus, avec leur résultat et les éventuels messages
   d'erreur.
 
@@ -65,7 +64,9 @@ Pour contrôler et corriger ce qui a été enregistré :
 
 - **Valeurs suspectes** : les valeurs au-delà du plausible (un saut de compteur, par
   exemple), à corriger ou supprimer ;
-- **Un jour, un compteur** : toutes les valeurs d'une journée, pour vérifier ou corriger ;
+- **Un jour, un compteur** : toutes les valeurs d'une journée, pour vérifier ou corriger. Si
+  Home Assistant envoie le niveau de votre batterie, l'entrée « Niveau de la batterie (%) »
+  montre les relevés de la journée, en lecture seule ;
 - **Supprimer une plage** : effacer une période où un capteur envoyait n'importe quoi, puis la
   réimporter.
 
