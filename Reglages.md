@@ -48,7 +48,8 @@ bruit, ou à toute heure). WattsUp cherche pour chacun le créneau le moins cher
 
 ### Home Assistant
 
-- **API d'ingestion** : mode d'envoi (horaire ou quotidien), adresse d'envoi, token
+- **API d'ingestion** : date du dernier envoi reçu et, si Home Assistant l'envoie, le dernier
+  niveau de la batterie ; mode d'envoi (horaire ou quotidien), adresse d'envoi, token
   (générer, régénérer, révoquer).
 - **Derniers envois** : les envois reçus, avec leur résultat et les éventuels messages
   d'erreur.
