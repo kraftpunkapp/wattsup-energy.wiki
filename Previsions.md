@@ -27,8 +27,13 @@ vos heures de consommation.
 
 Le bilan du jour (production, consommation, achats au réseau et leur coût, heure où la batterie
 sera pleine), puis les heures en barres : la consommation **couverte sur place** (solaire,
-batterie) et **achetée**, la production prévue en barre claire derrière, et en courbe le **coût
-d'un kWh de plus** à chaque heure. Touchez une heure pour lire son détail.
+batterie) et **achetée**, la production en barre claire derrière, et en courbe le **coût d'un
+kWh de plus** à chaque heure à venir. Touchez une heure pour lire son détail.
+
+**Aujourd'hui**, les heures déjà écoulées montrent ce qui s'est **réellement passé**, avec un
+**trait** à la consommation qui était prévue (la prévision faite la veille au soir) ; les heures
+à venir, plus claires, restent prévues. Sous le graphique : « Depuis minuit : 9 kWh consommés
+pour 6,4 prévus », et de même pour la production.
 
 ## Quand lancer vos appareils
 
