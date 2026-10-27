@@ -95,6 +95,7 @@ Depuis le blueprint importé, **Créer une automatisation**, puis renseignez les
 | Import réseau | le compteur cumulé d'électricité achetée |
 | Export, production solaire, charge, décharge | les compteurs correspondants, s'ils existent |
 | Couleur Tempo | facultatif : un capteur dont l'état vaut bleu, blanc ou rouge (WattsUp connaît déjà le calendrier Tempo) |
+| Niveau de la batterie | facultatif, en envoi horaire : le pourcentage de charge de la batterie ; les [prévisions](Previsions) partent alors du niveau réel |
 | Postes | une ligne par poste : `slug: sensor.xxx_energy`, les slugs sont affichés dans Réglages › Postes |
 
 Enregistrez. Le **premier envoi sert de référence** : les consommations apparaissent à partir

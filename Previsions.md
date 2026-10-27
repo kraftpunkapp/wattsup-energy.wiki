@@ -17,8 +17,9 @@ vos heures de consommation.
   (Rentabilité › équipements).
 - **Consommation** : vos habitudes des derniers jours du même type (semaine, samedi ou
   dimanche). Avec un chauffage électrique, elle tient compte du froid annoncé.
-- **Batterie** : elle se charge avec le surplus prévu, puis couvre la soirée. Son niveau n'étant
-  pas encore transmis par Home Assistant, elle est supposée vide à minuit.
+- **Batterie** : elle se charge avec le surplus prévu, puis couvre la soirée. Si Home Assistant
+  envoie son **niveau** (entrée « Niveau de la batterie » du blueprint), la simulation part du
+  niveau réel ; sinon elle est supposée vide à minuit.
 - **Prix** : celui de votre contrat à chaque heure (heures creuses, couleur Tempo de demain, prix
   spot).
 
