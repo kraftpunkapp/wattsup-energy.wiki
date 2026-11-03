@@ -30,9 +30,10 @@ tard (Mon compte › Parcours de bienvenue).
 
 ## Se repérer
 
-- Le menu donne accès à la **Vue d'ensemble**, au **Chauffage**, à la **Rentabilité**, aux
-  **Contrats** et aux **Réglages** (sur téléphone : la barre en bas de l'écran). Les entrées
-  dépendent de votre profil.
+- Le menu donne accès à l'**Accueil** (la Vue d'ensemble), aux **Prévisions**, au **Chauffage**,
+  à la **Rentabilité**, aux **Contrats** et aux **Réglages**. Sur téléphone, la barre en bas
+  de l'écran garde Accueil, Prévisions, Chauffage et Rentabilité ; Contrats et Réglages sont
+  sous **Plus**. Les entrées dépendent de votre profil.
 - Le statut **Home Assistant** (pastille et délai depuis le dernier envoi) indique si les
   données arrivent bien.
 - Une **pastille orangée** sur une entrée du menu signale une alerte en cours sur cette page.
