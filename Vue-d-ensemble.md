@@ -3,6 +3,9 @@
 La page d'accueil : ce que coûte votre énergie, d'où elle vient et comment faire mieux. Le
 sélecteur en haut choisit la période (**mois** ou **année**, flèches ‹ › pour naviguer).
 
+> **Mois et Année** se choisissent en haut de page ; en dessous, « Mesures jusqu'au… » indique
+> la date du dernier envoi de Home Assistant. La carte **Budget** compare avec l'an dernier.
+
 ## À surveiller
 
 Quand une alerte est en cours (stock bas, Home Assistant muet…), une carte en tête de page la

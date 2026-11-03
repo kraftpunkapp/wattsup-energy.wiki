@@ -26,6 +26,12 @@ autres ; le reste du temps, elle est ignorée.
 Des modèles prêts à remplir sont proposés, dont **Saisons** (prix d'hiver et d'été) et
 **Week-end + 1 jour** (un jour de semaine choisi au prix du week-end, comme Zen Week-End Plus).
 
+## Vue d'ensemble de la page
+
+Le contrat en cours est à gauche, avec le diagnostic (est-il adapté à votre consommation ?),
+les offres les plus proches à droite, puis la liste complète et l'historique de vos contrats.
+Pour un contrat en heures creuses, une frise montre la journée tarifaire.
+
 ## Le contrat en cours
 
 Il est encadré et marqué **En cours** : prix du jour en grand, abonnement par mois et par

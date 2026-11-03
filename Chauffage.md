@@ -24,21 +24,28 @@ Choisissez la saison avec ‹ › (la saison en cours par défaut ; ses dates se
 
 - Chiffres clés comparés à la saison précédente **sur la même durée** : coût, sacs versés,
   bois brûlé, électricité de chauffage, température moyenne.
-- **Coût de chauffe par mois**, empilé par énergie, avec les **degrés-jours** en dessous : plus
-  il fait froid, plus ils sont hauts. Cela permet de comparer deux hivers de rigueur
-  différente.
+- **Coût de chauffe par mois** sur **toute la saison**, empilé par énergie, avec la saison
+  précédente en hachuré. Sous chaque mois, une **jauge « froid »** dit s'il a été doux,
+  normal ou rude, ce qui permet de comparer deux hivers de rigueur différente. Un mois en cours
+  est signalé comme partiel.
 - La chaleur consommée par degré-jour indique si la maison chauffe plus ou moins efficacement
   qu'avant.
 
 ## Prévision de réapprovisionnement
 
-D'après vos deux dernières saisons, corrigées du froid, et votre stock actuel : ce qu'il
-reste à consommer, ce qu'il faut acheter, en sacs et en palettes. Choisissez l'échéance
-(**Fin de cette saison** ou **Saison prochaine**) et le scénario (**Hiver doux**, **moyen** ou
-**rigoureux**).
+D'après vos deux dernières saisons, corrigées du froid, et votre stock actuel, en deux colonnes :
+
+- **Cette saison** : le stock face aux besoins d'un hiver doux, moyen ou rigoureux, avec la marge
+  de chaque scénario ;
+- **Saison prochaine** : choisissez le scénario, et lisez le besoin, ce qu'il restera et ce qu'il
+  faut acheter, en sacs et en palettes, au prix de votre dernier achat.
 
 Il faut au moins une saison complète de données pour une prévision fiable.
 
 ## Journal des combustibles
 
-Vos dernières saisies (achats, relevés, consommations), modifiables et supprimables.
+Vos cinq dernières saisies (achats, relevés, consommations), repérables à la couleur de leur
+icône ; « Tout le journal » ouvre la liste complète. Chacune est modifiable et supprimable.
+
+Si vous n'avez pas déclaré de bois, une invitation propose de le suivre ; « Non, masquer »
+est mémorisé pour votre foyer.

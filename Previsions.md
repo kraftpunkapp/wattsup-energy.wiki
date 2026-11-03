@@ -8,6 +8,13 @@ aussi.
 Il faut des envois **horaires** de Home Assistant : en envoi quotidien, WattsUp ne connaît pas
 vos heures de consommation.
 
+## Demain en un coup d'œil
+
+La page de demain commence par ce que la journée devrait coûter, la part achetée en **heures
+creuses** (d'après les plages de votre contrat), la répartition réseau, panneaux et batterie,
+et ce que le solaire et la batterie vous évitent de payer. Suivent, pour chaque appareil
+déclaré, le créneau conseillé et l'économie.
+
 ## D'où viennent les prévisions
 
 - **Production solaire** : la météo prévue pour votre commune (rayonnement heure par heure),
