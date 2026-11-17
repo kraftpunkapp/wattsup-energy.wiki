@@ -45,7 +45,11 @@ Il faut au moins une saison complète de données pour une prévision fiable.
 ## Journal des combustibles
 
 Vos cinq dernières saisies (achats, relevés, consommations), repérables à la couleur de leur
-icône ; « Tout le journal » ouvre la liste complète. Chacune est modifiable et supprimable.
+icône ; « Tout le journal » ouvre la liste complète. Chacune est modifiable (quantité, prix d'un achat et date) et supprimable.
+
+Bois coupé sur place ou offert : saisissez l'achat à **0 €**. Le lot compte dans le stock et fait
+baisser le coût réel de la saison, mais pas le prix retenu pour la prochaine commande, qui reprend
+le dernier achat payant.
 
 Si vous n'avez pas déclaré de bois, une invitation propose de le suivre ; « Non, masquer »
 est mémorisé pour votre foyer.
