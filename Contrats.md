@@ -32,13 +32,21 @@ Le contrat en cours est à gauche, avec le diagnostic (est-il adapté à votre c
 les offres les plus proches à droite, puis la liste complète et l'historique de vos contrats.
 Pour un contrat en heures creuses, une frise montre la journée tarifaire.
 
+## Les nouveaux horaires d'heures creuses
+
+Les heures creuses changent pour de nombreux foyers à partir du 1er décembre 2026. Avec un
+contrat en heures creuses, un encart vous invite à vérifier vos horaires (facture ou espace
+client). **Mettre à jour mes horaires** ouvre la saisie, préremplie avec les prix et les
+plages actuels : changez les plages et la date d'effet. **Masquer** le retire pour de bon.
+
 ## Le contrat en cours
 
 Il est encadré et marqué **En cours** : prix du jour en grand, abonnement par mois et par
 an, frise des heures creuses sur 24 h.
 
-- **Nouveaux prix à partir du…** : quand votre fournisseur change ses tarifs. Les anciens
-  prix restent appliqués aux jours passés.
+- **Nouveaux prix** (**Nouveaux prix ou horaires** pour un contrat en heures creuses) :
+  quand votre fournisseur change ses tarifs ou vos horaires. Donnez la date d'effet : les
+  anciens restent appliqués avant cette date, y compris pour une date à venir.
 - **J'ai changé de contrat le…** : clôt l'ancien la veille et ouvre le nouveau.
 - Pour un contrat résilié : décochez « Toujours en cours » et indiquez la date.
 
