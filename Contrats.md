@@ -39,6 +39,11 @@ contrat en heures creuses, un encart vous invite à vérifier vos horaires (fact
 client). **Mettre à jour mes horaires** ouvre la saisie, préremplie avec les prix et les
 plages actuels : changez les plages et la date d'effet. **Masquer** le retire pour de bon.
 
+Vos horaires d'été diffèrent de ceux d'hiver ? Cochez **Horaires différents en été** dans la
+saisie du contrat : une liste de plages pour l'hiver (novembre à mars), une pour l'été (avril
+à octobre). La carte montre alors deux frises, et le calcul, la comparaison, les offres du
+marché et les créneaux conseillés suivent la saison. Une fois saisies, l'encart disparaît.
+
 ## Le contrat en cours
 
 Il est encadré et marqué **En cours** : prix du jour en grand, abonnement par mois et par
