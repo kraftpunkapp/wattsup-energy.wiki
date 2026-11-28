@@ -29,7 +29,7 @@ Des modèles prêts à remplir sont proposés, dont **Saisons** (prix d'hiver et
 ## Vue d'ensemble de la page
 
 Le contrat en cours est à gauche, avec le diagnostic (est-il adapté à votre consommation ?),
-les offres les plus proches à droite, puis la liste complète et l'historique de vos contrats.
+les offres les moins chères à droite, puis la liste complète et l'historique de vos contrats.
 Pour un contrat en heures creuses, une frise montre la journée tarifaire.
 
 ## Les nouveaux horaires d'heures creuses
