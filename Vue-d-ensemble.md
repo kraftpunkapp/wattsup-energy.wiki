@@ -12,6 +12,9 @@ Quand une alerte est en cours (stock bas, Home Assistant muet…), une carte en 
 signale avec une action en un clic. « Masquer » la cache pour 7 jours, sauf si elle
 s'aggrave. Voir [Alertes et notifications](Alertes-et-notifications).
 
+Avec un contrat Heures creuses, un encart peut aussi vous inviter à vérifier vos horaires
+(réforme à partir du 1er décembre 2026). Voir [Contrats](Contrats).
+
 ## Budget
 
 - **Coût réel de l'électricité** sur la période, abonnement compris, calculé avec le contrat
