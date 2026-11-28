@@ -103,8 +103,12 @@ vôtres est approximative ; c'est signalé sous l'offre.
 
 ### Les offres du marché
 
-Le classement inclut les offres des fournisseurs (EDF dont les tarifs réglementés,
-TotalEnergies, Engie, Mint, Alpiq, Enercoop, La Bellenergie, Alterna…).
+Le classement inclut les offres de plus de vingt fournisseurs (EDF dont les tarifs réglementés,
+TotalEnergies, Engie, Octopus, Mint, Alpiq, Enercoop, La Bellenergie, Alterna…).
+
+Ne sont pas classées : les offres fermées aux nouveaux abonnés, les offres réservées à
+certains clients (zone géographique, véhicule électrique, panneaux solaires, contrat déjà
+détenu…) et celles dont WattsUp ne sait pas encore calculer le prix.
 
 - **Puissance du compteur** : indiquez-la la première fois (6, 9 ou 12 kVA en un clic, ou une
   autre dans la liste). Elle figure sur votre facture et votre contrat ; vous pouvez la changer
