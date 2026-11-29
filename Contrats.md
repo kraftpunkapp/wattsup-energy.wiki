@@ -23,7 +23,8 @@ Une règle peut aussi être réservée aux **jours de sobriété EDF** (option Z
 cochez **Seulement les jours de sobriété EDF (Zen Flex)**. Ces jours-là, elle passe avant les
 autres ; le reste du temps, elle est ignorée.
 
-De même, **Seulement les jours rouges Tempo** réserve une règle aux jours rouges (OctoSaisons).
+De même, **Seulement les jours rouges Tempo** réserve une règle aux jours rouges (OctoSaisons),
+et **Seulement les jours Éclair** aux jours Éclair de TotalEnergies.
 Pour tout le contrat, deux options : **Jours fériés facturés comme un dimanche**, et **Ajouter
 le prix du marché EPEX à chaque heure** pour une offre indexée (le cours de l'heure, TVA
 comprise, s'ajoute au prix de la règle ; envoi horaire nécessaire).
@@ -131,6 +132,8 @@ détenu…) et celles dont WattsUp ne sait pas encore calculer le prix.
   semaine et vous indique le moins cher pour votre consommation ; **Ajouter à mes offres**
   reprend ce jour.
 - Les offres **Zen Flex** sont comparées avec les vrais jours de sobriété des 12 derniers mois.
+- L'offre **Jours Éclair** l'est avec les jours Éclair annoncés. Un jour dont le calendrier ne
+  dit rien est compté comme normal et signalé sous l'offre : son coût peut être sous-estimé.
 - Les offres **au prix spot** (Sobry) et les offres **indexées** (Frank Dynamique) sont
   rejouées avec le prix du marché de chaque heure.
   Elles demandent un envoi horaire : en envoi quotidien, elles sont listées en bas de la carte
